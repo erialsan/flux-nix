@@ -5,7 +5,7 @@
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
 
     flux-src = {
-      url = "github:killown/flux/6479c9060b141c1e56d42e0e8c7279a102de2b32";
+      url = "github:killown/flux";
       flake = false;
     };
   };
