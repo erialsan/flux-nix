@@ -14,6 +14,7 @@
   openssl,
   pango,
   poppler_gi,
+  sqlite,
   vte-gtk4,
   ffmpeg,
   icoutils,
@@ -46,6 +47,7 @@ rustPlatform.buildRustPackage {
     openssl
     pango
     poppler_gi
+    sqlite
     vte-gtk4
   ];
 
